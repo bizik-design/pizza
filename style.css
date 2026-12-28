@@ -1,0 +1,100 @@
+:root {
+    --primary-color: #ff6b6b;
+    --secondary-color: #4ecdc4;
+    --background-color: #f7f7f7;
+    --text-color: #333;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color: var(--background-color);
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-color);
+}
+
+.pizza-icon {
+    width: 40px;
+    height: 40px;
+}
+
+.hero {
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    padding: 50px 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.h1 {
+    font-size: 2.5em;
+    margin: 0;
+    color: #fff;
+}
+
+.button-primary {
+    background-color: var(--secondary-color);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: var(--text-color);
+    margin-top: 20px;
+}
+
+.content-wrapper {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: var(--background-color);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+table, tr, td {
+    border: 1px solid var(--text-color);
+    border-collapse: collapse;
+    padding: 15px;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+}
+
+h2 {
+    color: var(--primary-color);
+    margin-top: 0;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+.name, .address, .phone {
+    padding: 10px;
+    border: 1px solid var(--text-color);
+    border-radius: 5px;
+    width: 100%;
+}
+
+
+.toppings-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+}

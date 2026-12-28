@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">
+            <img class="pizza-icon" src="images/pizza-doodle-isolated_1366-256.jpg.avif" alt="Pizza Icon">
+        </a>
+        <a href="#Menu">Menu</a>
+        <a href="#Order">Order Now</a>
+    </nav>
+
+    <section class="hero">
+        <h1 class="h1">Welcome to My Pizza Store</h1>
+        <p class="hero-content">We offer a variety of delicious pizzas made with fresh ingredients. 
+            Choose your favorite ingredientsand place your order today!
+        </p>
+        <a href="#Order" class="button-primary">Order Now</a>
+    </section>
+
+    <section id="Menu" class="Menu">
+        <div class="content-wrapper">
+            <h2>Our Menu</h2>
+            <table>
+                <tr>
+                    <th colspan="2">Pizza made for you</th>
+                </tr>
+                <tr>
+                    <td style="font-weight: bold;">Topping</td>
+                    <td style="font-weight: bold;">Price</td>
+                </tr>
+                <tr>
+                    <td>Cheese</td>
+                    <td>$1</td>
+                </tr>
+                <tr>
+                    <td>Tomato</td>
+                    <td>$1</td>
+                </tr>
+                <tr>
+                    <td>Onion</td>
+                    <td>$1</td>
+                </tr>
+                <tr>
+                    <td>Olives</td>
+                    <td>$1</td>
+                </tr>
+            </table>
+            <p>Note: All pizzas are made with fresh ingredients and can be customized with your favorite toppings.<br>
+            Base price: $10</p>
+        </div>
+    </section>
+
+    <section id="Order" class="Order">
+
+        <div class="content-wrapper">
+
+            <form>
+
+                <input type="text" class="name" placeholder="Name" required>
+                <input type="text" class="address" placeholder="Address" required>
+                <input type="text" class="phone" placeholder="Phone Number" required>
+
+                <h3>Select your toppings:</h3>
+
+                <ul class="toppings-list">
+                    <li><input type="checkbox" class="toppings" value="cheese"> Cheese</li>
+                    <li><input type="checkbox" class="toppings" value="tomato"> Tomato</li>
+                    <li><input type="checkbox" class="toppings" value="onion"> Onion</li>
+                    <li><input type="checkbox" class="toppings" value="olives"> Olives</li>
+                </ul>
+                
+                <button class="button-primary" type="submit">Place Order</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</body>
+</html>
